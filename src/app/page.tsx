@@ -1,102 +1,103 @@
-import Image from "next/image";
+"use client";
 
 export default function Home() {
   return (
-    <div className="font-sans grid grid-rows-[20px_1fr_20px] items-center justify-items-center min-h-screen p-8 pb-20 gap-16 sm:p-20">
-      <main className="flex flex-col gap-[32px] row-start-2 items-center sm:items-start">
-        <Image
-          className="dark:invert"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={180}
-          height={38}
-          priority
-        />
-        <ol className="font-mono list-inside list-decimal text-sm/6 text-center sm:text-left">
-          <li className="mb-2 tracking-[-.01em]">
-            Get started by editing{" "}
-            <code className="bg-black/[.05] dark:bg-white/[.06] font-mono font-semibold px-1 py-0.5 rounded">
-              src/app/page.tsx
-            </code>
-            .
-          </li>
-          <li className="tracking-[-.01em]">
-            Save and see your changes instantly.
-          </li>
-        </ol>
-
-        <div className="flex gap-4 items-center flex-col sm:flex-row">
-          <a
-            className="rounded-full border border-solid border-transparent transition-colors flex items-center justify-center bg-foreground text-background gap-2 hover:bg-[#383838] dark:hover:bg-[#ccc] font-medium text-sm sm:text-base h-10 sm:h-12 px-4 sm:px-5 sm:w-auto"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={20}
-              height={20}
-            />
-            Deploy now
-          </a>
-          <a
-            className="rounded-full border border-solid border-black/[.08] dark:border-white/[.145] transition-colors flex items-center justify-center hover:bg-[#f2f2f2] dark:hover:bg-[#1a1a1a] hover:border-transparent font-medium text-sm sm:text-base h-10 sm:h-12 px-4 sm:px-5 w-full sm:w-auto md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Read our docs
-          </a>
+    <div className="bg-gray-50 text-gray-800">
+      {/* Navbar */}
+      <nav className="bg-white shadow-md sticky top-0 z-50">
+        <div className="max-w-7xl mx-auto flex justify-between items-center p-5">
+          <h1 className="text-2xl font-bold text-indigo-600">Sheeza Consulting</h1>
+          <ul className="flex space-x-6 font-medium">
+            <li><a href="#home" className="hover:text-indigo-600">Home</a></li>
+            <li><a href="#services" className="hover:text-indigo-600">Services</a></li>
+            <li><a href="#about" className="hover:text-indigo-600">About</a></li>
+            <li><a href="#team" className="hover:text-indigo-600">Team</a></li>
+            <li><a href="#contact" className="hover:text-indigo-600">Contact</a></li>
+          </ul>
         </div>
-      </main>
-      <footer className="row-start-3 flex gap-[24px] flex-wrap items-center justify-center">
-        <a
-          className="flex items-center gap-2 hover:underline hover:underline-offset-4"
-          href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <Image
-            aria-hidden
-            src="/file.svg"
-            alt="File icon"
-            width={16}
-            height={16}
-          />
-          Learn
-        </a>
-        <a
-          className="flex items-center gap-2 hover:underline hover:underline-offset-4"
-          href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <Image
-            aria-hidden
-            src="/window.svg"
-            alt="Window icon"
-            width={16}
-            height={16}
-          />
-          Examples
-        </a>
-        <a
-          className="flex items-center gap-2 hover:underline hover:underline-offset-4"
-          href="https://nextjs.org?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <Image
-            aria-hidden
-            src="/globe.svg"
-            alt="Globe icon"
-            width={16}
-            height={16}
-          />
-          Go to nextjs.org →
-        </a>
+      </nav>
+
+      {/* Hero Section */}
+      <section id="home" className="bg-indigo-600 text-white text-center py-24 px-6">
+        <h2 className="text-4xl md:text-5xl font-bold mb-4">Empowering Businesses for the Future</h2>
+        <p className="max-w-2xl mx-auto text-lg">
+          Sheeza Consulting provides world-class business strategies, digital solutions, 
+          and leadership training to help companies grow and succeed.
+        </p>
+        <button className="mt-6 px-6 py-3 bg-white text-indigo-600 rounded-lg font-semibold hover:bg-gray-100">
+          Get Started
+        </button>
+      </section>
+
+      {/* Services */}
+      <section id="services" className="py-20 max-w-7xl mx-auto px-6">
+        <h3 className="text-3xl font-bold text-center mb-12">Our Services</h3>
+        <div className="grid md:grid-cols-3 gap-10">
+          <div className="bg-white p-6 shadow rounded-lg">
+            <h4 className="text-xl font-semibold mb-3">Business Strategy</h4>
+            <p className="text-gray-600">Helping companies design effective business models and growth plans for a competitive edge.</p>
+          </div>
+          <div className="bg-white p-6 shadow rounded-lg">
+            <h4 className="text-xl font-semibold mb-3">Digital Transformation</h4>
+            <p className="text-gray-600">Guiding businesses to adopt modern digital tools, AI, and cloud solutions to scale globally.</p>
+          </div>
+          <div className="bg-white p-6 shadow rounded-lg">
+            <h4 className="text-xl font-semibold mb-3">Leadership Training</h4>
+            <p className="text-gray-600">Empowering leaders and teams with essential skills for decision-making and innovation.</p>
+          </div>
+        </div>
+      </section>
+
+      {/* About Us */}
+      <section id="about" className="bg-gray-100 py-20 px-6">
+        <div className="max-w-5xl mx-auto text-center">
+          <h3 className="text-3xl font-bold mb-6">About Us</h3>
+          <p className="text-gray-700 leading-relaxed">
+            Founded in 2020, Sheeza Consulting has worked with 200+ businesses worldwide.
+            Our mission is to help organizations unlock their true potential through innovative
+            strategies, cutting-edge technology, and expert advisory services. We believe that 
+            every business, whether small or large, deserves the opportunity to thrive in a 
+            fast-changing digital world.
+          </p>
+        </div>
+      </section>
+
+      {/* Team */}
+      <section id="team" className="py-20 max-w-7xl mx-auto px-6">
+        <h3 className="text-3xl font-bold text-center mb-12">Meet Our Team</h3>
+        <div className="grid md:grid-cols-3 gap-10 text-center">
+          <div className="bg-white p-6 shadow rounded-lg">
+            <h4 className="text-xl font-semibold">Sheeza Fatima</h4>
+            <p className="text-gray-600">Founder & CEO</p>
+          </div>
+          <div className="bg-white p-6 shadow rounded-lg">
+            <h4 className="text-xl font-semibold">Ali Khan</h4>
+            <p className="text-gray-600">Head of Strategy</p>
+          </div>
+          <div className="bg-white p-6 shadow rounded-lg">
+            <h4 className="text-xl font-semibold">Ayesha Ahmed</h4>
+            <p className="text-gray-600">Lead Consultant</p>
+          </div>
+        </div>
+      </section>
+
+      {/* Contact */}
+      <section id="contact" className="bg-indigo-600 text-white py-20 px-6 text-center">
+        <h3 className="text-3xl font-bold mb-6">Get in Touch</h3>
+        <p className="mb-6">We’d love to hear from you. Fill out the form below and our team will reach out to you shortly.</p>
+        <form className="max-w-xl mx-auto">
+          <input type="text" placeholder="Your Name" className="w-full p-3 rounded mb-4 text-black"/>
+          <input type="email" placeholder="Your Email" className="w-full p-3 rounded mb-4 text-black"/>
+          <textarea placeholder="Your Message" rows={4} className="w-full p-3 rounded mb-4 text-black"></textarea>
+          <button className="w-full bg-white text-indigo-600 py-3 font-semibold rounded hover:bg-gray-100">
+            Send Message
+          </button>
+        </form>
+      </section>
+
+      {/* Footer */}
+      <footer className="bg-gray-900 text-gray-400 py-6 text-center">
+        <p>© 2025 Sheeza Consulting. All rights reserved.</p>
       </footer>
     </div>
   );
